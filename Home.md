@@ -1,0 +1,2 @@
+GpPoint
+Es una alicación para rastrear equipos mediante el gps de un telfono inteligente que cuente con sistema operativo android, ese enviara las coordenadas a un servidor donde se almacenara las ubicaciones del equipo para una posterior anaisis de informacion.
